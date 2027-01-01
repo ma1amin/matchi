@@ -1,241 +1,230 @@
-# Matchi
+<!--
+  Matchi README
+  Animated Fluent Emoji assets are hosted by the Animated-Fluent-Emojis project.
+  See the attribution and usage note at the end of this document.
+-->
 
-> A confidential platform for discovering, evaluating, and connecting with the right people and organisations for business opportunities.
+<div align="center">
 
-| Project detail | Current direction |
+  <h1>Matchi</h1>
+
+  <p><strong>Confidential opportunities. Qualified connections. Better decisions.</strong></p>
+
+  <p>
+    <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Briefcase.png" alt="Briefcase" width="42" height="42" />
+    &nbsp;
+    <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Balance%20Scale.png" alt="Balance scale" width="42" height="42" />
+    &nbsp;
+    <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Handshake.png" alt="Handshake" width="42" height="42" />
+  </p>
+
+  <p>
+    <img src="https://img.shields.io/badge/Project-Discovery%20%26%20Definition-6C5CE7?style=for-the-badge" alt="Project status" />
+    <img src="https://img.shields.io/badge/Languages-Arabic%20%7C%20English-0EA5A4?style=for-the-badge" alt="Languages" />
+    <img src="https://img.shields.io/badge/Platform-Web%20First-2563EB?style=for-the-badge" alt="Platform" />
+  </p>
+
+  <p>
+    <a href="https://github.com/ma1amin/matchi">Repository</a>
+    ·
+    <a href="#-the-concept">The concept</a>
+    ·
+    <a href="#-how-it-works">How it works</a>
+    ·
+    <a href="#-documentation">Documentation</a>
+  </p>
+
+</div>
+
+---
+
+## 🧭 The concept
+
+**Matchi** is a confidential business-opportunity platform that connects people and organisations with qualified providers, specialists, teams, and potential partners through a structured process that limits premature identity disclosure.
+
+An opportunity owner can describe a requirement, define what information may be shared, and reach relevant participants. Providers can assess the opportunity and submit proposals without immediately exposing their identities. When both parties are ready, Matchi coordinates the required confidentiality steps and controlled introduction.
+
+The platform brings together three connected models:
+
+| Model | What it enables |
 |---|---|
-| Status | Business and product definition |
-| Repository | [ma1amin/matchi](https://github.com/ma1amin/matchi) |
-| Operating company | InfoLogix |
-| Initial commercial focus | Saudi Arabia, then GCC and MENA |
-| Intended reach | International |
-| Languages | Arabic and English from the first release |
-| Initial interface | Responsive web platform |
+| 🕶️ **Blind matchmaking** | Discover relevant people and organisations based on capability and fit before revealing identities. |
+| ⚖️ **Confidential procurement** | Invite qualified providers to respond to a common brief under consistent rules. |
+| 🤝 **Business opportunity exchange** | Explore projects, services, outsourcing, consulting, retainers, partnerships, and collaborations. |
 
-## 1. Overview
+Matchi is not designed as a conventional public supplier directory where visibility is bought. Its core is the **managed opportunity lifecycle**: qualification, controlled disclosure, fair evaluation, proposal management, and trusted introduction.
 
-Matchi is a digital platform for confidential, structured business matchmaking. It connects individuals, startups, companies, public-sector organisations, non-profits, investors, and other opportunity owners with qualified service providers, consultants, specialists, teams, and potential business partners.
+## 🎯 The problem we address
 
-Its defining approach is **controlled identity disclosure**. Participants can assess opportunities and submit or evaluate proposals without immediately exposing personal or organisational identities. Identity is disclosed through an agreed and governed process, subject to applicable confidentiality requirements.
+Finding a provider or business partner is often harder than finding a name.
 
-The platform combines three related models:
+- Sensitive requirements may expose strategy, identity, or commercial information too early.
+- Brand recognition and personal networks can outweigh the quality of a proposed solution.
+- Inconsistent briefs make proposals difficult to compare.
+- Smaller providers and independent specialists may struggle to access relevant opportunities.
+- Unstructured discussions consume time without producing clear, comparable offers.
+- Clients and providers need stronger confidence in participant identity, credentials, and intent.
 
-1. **Blind matchmaking:** connect parties based on requirements, capabilities, and fit before revealing identities.
-2. **Confidential procurement:** invite qualified providers to compete under a common brief and submission process.
-3. **Business opportunity exchange:** facilitate structured opportunities for services, outsourcing, consulting, long-term engagements, partnerships, and other forms of collaboration.
+Matchi aims to make opportunity discovery more structured, confidential, and fair for both sides.
 
-Matchi is not intended to be a conventional public directory or a marketplace where visibility is primarily purchased. Its core product is the managed opportunity lifecycle: qualification, controlled disclosure, fair evaluation, proposal management, and trusted introduction.
+## 🌐 Vision and ambition
 
-## 2. The problem
+Build a trusted international network where individuals and organisations can publish opportunities, reach qualified participants, evaluate proposals on clearer terms, and establish business relationships when both parties are ready.
 
-Finding a suitable provider or business partner can be difficult for reasons beyond discovering names:
+**Market approach**
 
-- Premature disclosure of a client's identity, strategy, project, or commercial information.
-- Decisions influenced by brand recognition and personal connections rather than proposal merit.
-- Difficulty comparing proposals submitted in different formats or against unclear requirements.
-- Limited access to qualified opportunities for smaller providers and independent specialists.
-- Unstructured discussions that consume time without producing comparable offers.
-- Concerns about confidentiality, information misuse, and direct circumvention.
-- Lack of a consistent process for qualifying participants and verifying credentials.
+1. 🇸🇦 Saudi Arabia as the initial commercial focus.
+2. 🌍 GCC expansion.
+3. 🌐 Wider MENA and selected international markets.
 
-Matchi aims to address these problems through a structured process with clear rules, controlled access, and evidence-based evaluation.
+The platform is intended for international availability. Legal, regulatory, verification, and data-residency requirements will still need to be assessed market by market.
 
-## 3. Product vision
+## 👥 Who Matchi serves
 
-Build a trusted international network where a person or organisation can publish a confidential opportunity, reach relevant and qualified participants, compare solutions on fair terms, and establish a direct relationship when both parties are ready.
-
-The long-term ambition is to support specialised matchmaking, multi-industry regional activity, international confidential procurement, and a broader ecosystem for commercial collaboration.
-
-## 4. Core principles
-
-| Principle | Product implication |
-|---|---|
-| Confidentiality | Reveal information progressively and only to authorised participants. |
-| Neutrality | Paid membership must not buy preferential technical ranking or unfair access. |
-| Fairness | Give eligible participants consistent requirements, deadlines, and submission rules. |
-| Verification | Validate identity and relevant credentials behind the scenes. |
-| Transparency | Explain opportunity rules, evaluation criteria, fees, and disclosure conditions. |
-| Accountability | Maintain appropriate audit records for important actions and decisions. |
-| User control | Let opportunity owners configure participation and disclosure within platform safeguards. |
-| Accessibility | Provide complete Arabic and English experiences from the first release. |
-
-## 5. Users and participants
-
-### Opportunity owners
-
+**Opportunity owners**
 - Individuals, entrepreneurs, and startups
 - Small and medium-sized businesses
 - Enterprises
-- Government and public-sector entities
+- Government and public-sector organisations
 - Non-profit organisations
 - Investors and business owners
-- Other organisations seeking qualified providers or partners
 
-### Providers and participants
-
+**Providers and participants**
 - Freelancers and independent professionals
 - Consultants and subject-matter specialists
-- Small delivery teams and specialist groups
-- Software and technology companies
-- Professional-services firms, agencies, and consultancies
+- Specialist teams and agencies
+- Technology and software companies
+- Professional-services firms and consultancies
 - Enterprises and outsourcing providers
 - Potential strategic and commercial partners
 
-Verification requirements will depend on participant type, opportunity category, risk, jurisdiction, and services involved.
+Verification requirements will be proportionate to the participant type, opportunity category, risk, and jurisdiction.
 
-## 6. Opportunity types
+## 🧩 What can be matched
 
-Matchi is designed to support more than one-off project procurement:
+Matchi is intended to support more than one-off project procurement.
 
-- Fixed-scope projects and professional services
-- Technical and business consulting
-- Long-term service agreements and retainers
-- Outsourcing and managed services
-- Dedicated teams and resource engagements
-- Specialist assignments
-- Strategic and commercial partnerships
-- Joint ventures and collaboration opportunities
+- 🚀 Fixed-scope projects and deliverables
+- 🧠 Consulting and advisory engagements
+- 🛠️ Professional, technical, and specialist services
+- 🏢 Outsourcing and managed services
+- 👨‍💻 Dedicated teams and resource engagements
+- 🔁 Long-term service agreements and retainers
+- 🤝 Strategic and commercial partnerships
+- 🌱 Joint ventures and collaboration opportunities
 
-Each opportunity type may require a different qualification process, proposal structure, evaluation method, and commercial model.
+Each opportunity type may need its own qualification, proposal, evaluation, and contracting workflow.
 
-## 7. Proposed opportunity lifecycle
+## 🔄 How it works
 
-1. **Registration and verification:** participants register; the platform verifies identity and relevant credentials without automatically exposing them to other participants.
-2. **Opportunity creation:** the owner defines the need, category, scope, requirements, engagement model, deadlines, and disclosure level.
-3. **Qualification and matching:** discover suitable participants using capabilities, experience, credentials, availability, location, and opportunity-specific criteria. Automated discovery is complemented by human review where needed.
-4. **Invitation or application:** invite suitable participants or allow eligible providers to apply, according to opportunity settings.
-5. **Confidential briefing and questions:** approved participants receive permitted information. Questions are moderated, and material answers are shared consistently.
-6. **Proposal submission:** providers submit the required format, such as a fixed price, time-and-materials estimate, or technical and commercial proposal. Revisions may be allowed before the deadline.
-7. **Evaluation and selection:** proposals are assessed against stated requirements. An opportunity may select one provider or multiple providers for separate work packages.
-8. **Agreement and disclosure:** where required, parties complete the relevant NDA or confidentiality process. Identity disclosure is controlled and recorded.
-9. **Introduction and engagement:** the platform facilitates the introduction. Parties negotiate, contract, and settle payments independently under the initial model.
-10. **Outcome records:** where permitted, verified outcome information and relevant feedback support future matching.
+The following is the proposed high-level journey. Detailed rules and exceptions are maintained in the product documentation.
 
-## 8. Anonymity and disclosure levels
+1. **Register and verify** — Participants register; Matchi verifies relevant identity and credentials behind the scenes.
+2. **Create an opportunity** — The owner defines the need, scope, requirements, engagement model, budget settings, deadlines, and disclosure level.
+3. **Discover and qualify** — Matching identifies relevant providers using capability, experience, credentials, availability, location, and opportunity-specific criteria. Human qualification supports automated discovery.
+4. **Invite or accept applications** — The opportunity uses invitations, controlled applications, or a combination of both.
+5. **Share the brief and clarify** — Participants receive information according to their access level. Questions are moderated and material answers are shared consistently.
+6. **Collect proposals** — Providers submit the required technical and commercial information in the format defined for the opportunity.
+7. **Evaluate and select** — The owner compares proposals against stated criteria. An opportunity may select one provider or multiple providers for separate work packages.
+8. **Complete confidentiality steps** — Where required, parties sign an NDA or other agreement before identity disclosure.
+9. **Introduce and engage** — Matchi facilitates the introduction. Parties negotiate, contract, and settle payments independently under the initial model.
+10. **Record verified outcomes** — Where permitted, relevant outcome information and feedback can inform future matching.
 
-Anonymity is a controlled platform state, not a promise that identity can never be inferred. Before disclosure, the interface should hide names, logos, direct contact details, and identifying metadata.
+## 🔐 Confidentiality by design
 
-The proposed information model has three levels:
+Anonymity is a **controlled platform state**, not a promise that identity can never be inferred. Before authorised disclosure, the experience should hide names, logos, direct contact details, and identifying metadata.
 
-- **Level 1 — Initial brief:** general description, industry, broad scope, and initial requirements.
-- **Level 2 — Qualified brief:** detailed requirements, deliverables, and technical or operational information for approved participants.
-- **Level 3 — Restricted information:** sensitive documents or business information available only to specifically authorised parties under appropriate confidentiality conditions.
+The proposed disclosure model has three levels:
 
-Participants must be instructed not to reveal identifying details in text, audio, video, or submitted documents. Access should be logged and revocable where technically and legally appropriate.
+| Level | Information | Access |
+|---|---|---|
+| **1 · Initial brief** | General description, industry, broad scope, initial requirements | Eligible participants |
+| **2 · Qualified brief** | Detailed requirements, deliverables, technical or operational information | Approved participants |
+| **3 · Restricted information** | Sensitive documents and business information | Specifically authorised parties under suitable confidentiality conditions |
 
-## 9. Meetings and communications
+Identity and access controls must consider the whole experience: profiles, uploaded documents, metadata, notifications, meeting interfaces, file links, exports, and communications.
 
-The intended experience includes browser-based video, audio, and text sessions.
+Participants must be warned that speech, shared screens, document content, or voluntary disclosure can reveal identity. Technical controls reduce risk; they cannot guarantee anonymity against every form of inference.
 
-- Communications remain mediated by the platform until disclosure is authorised.
-- Questions can be moderated and relevant answers distributed consistently.
-- Audio participation should support identity masking where feasible.
-- Live meetings will not be recorded under the current product direction.
-- Participants must be warned that speech or shared content can reveal identity. Technical controls cannot guarantee anonymity if a participant voluntarily discloses identifying information.
+## 🛡️ Trust, verification, and reputation
 
-## 10. Verification, trust, and reputation
+Matchi should verify participants behind the scenes while preserving identity masking during blind stages.
 
-The platform should verify participants behind the scenes while keeping identities masked during blind stages. Depending on participant type and opportunity risk, verification may include:
+Depending on participant type and opportunity risk, checks may include:
 
-- Email and telephone ownership
-- Personal identity checks
-- Commercial registration and organisational details
-- Professional licences and relevant certifications
-- Portfolio and experience evidence
-- References or evidence of previous work
+- Personal identity and contact ownership
+- Commercial registration and organisation details
 - Authorised representative checks
+- Professional licences and certifications
+- Portfolio, experience, and references
+- Opportunity-specific eligibility
 
-Requirements should be proportionate. A freelancer should not face the same evidence requirements as a regulated company bidding for a high-risk enterprise engagement.
+Reputation should rely on relevant, verifiable signals rather than unmoderated public ratings alone. Potential indicators include verified completion history, client feedback, proposal reliability, and successful introductions. New participants should have a fair route to participate without an established platform history.
 
-Reputation should rely on relevant, verifiable indicators rather than unmoderated public ratings alone. Potential indicators include verified completion history, client feedback, proposal reliability, and successful introductions. New participants must not be automatically disadvantaged because they have no platform history.
+## 💼 Commercial model
 
-## 11. Confidentiality and agreements
+The proposed model combines several revenue streams:
 
-The platform is expected to provide standard NDA templates and support opportunity-specific or uploaded agreements.
+| Revenue stream | Intended value |
+|---|---|
+| **Success fees** | Fees associated with a clearly defined qualifying commercial outcome. |
+| **Client subscriptions** | Advanced opportunity management, analytics, and organisation features. |
+| **Supplier memberships** | Optional productivity, workflow, and business-management tools. |
+| **Enterprise environments** | Private workspaces, custom governance, and administration. |
+| **Managed matchmaking** | Optional human-assisted qualification and matching services. |
 
-Proposed workflow:
+Registration is intended to be free for clients and providers. Basic discovery and proposal participation should remain accessible.
 
-1. A proposal is selected or shortlisted.
-2. Both parties confirm that they wish to proceed.
-3. The required confidentiality agreement is prepared and signed.
-4. The platform verifies the parties and manages controlled identity disclosure.
-5. The parties proceed to direct discussions and independent contracting.
+**Fairness rule:** paid membership must not buy preferential technical ranking or override eligibility. Premium plans should add operational value, not purchase a better chance of winning.
 
-The signing mechanism must preserve legal validity while preventing premature identity exposure in the user interface. Templates, enforceability, and signing arrangements require jurisdiction-specific legal review before launch.
+The initial platform direction does not include project payment processing or escrow. Parties will contract and settle payments independently. Success-fee triggers, reporting, refunds, and anti-circumvention terms require further definition.
 
-## 12. Commercial model
+## 🌍 Arabic and English from day one
 
-Potential revenue streams:
-
-- **Success fees:** fees associated with a qualifying commercial outcome, potentially charged to both parties under disclosed terms.
-- **Client subscriptions:** advanced opportunity management, analytics, and organisational capabilities.
-- **Supplier memberships:** optional premium tools and operational features.
-- **Enterprise environments:** private workspaces and controlled matchmaking environments.
-- **Managed matchmaking:** optional human-assisted qualification and matching services.
-
-Registration is intended to be free for clients and suppliers. Basic discovery and proposal participation should remain accessible. Paid membership must not purchase preferential technical ranking or undermine fair competition. Premium features should focus on workflow, administration, analytics, support, and scale.
-
-The platform is not currently planned to process project payments. Parties will contract and settle payments independently. Fee triggers, reporting, anti-circumvention rules, refunds, and dispute handling remain to be defined.
-
-## 13. Administration and governance
-
-The platform will have an owner who can appoint administrators and operators. Expected capabilities include:
-
-- Reviewing and approving opportunities and participants
-- Managing verification requirements and exceptions
-- Moderating sessions and communications
-- Reviewing or rejecting non-compliant submissions
-- Managing complaints and disputes within the platform's defined remit
-- Controlling identity disclosure and access permissions
-- Managing enterprise environments
-- Reviewing audit records
-- Suspending or restricting accounts where justified
-
-Administrative access must use role-based permissions, least privilege, and auditable actions. Access to sensitive identity and document data must be restricted and monitored.
-
-## 14. Language and internationalisation
-
-Arabic and English are mandatory from the first release. Both must be complete product experiences, not partial translations.
+Arabic and English are mandatory from the first release. Both must be complete product experiences.
 
 This includes:
 
-- Full right-to-left and left-to-right interface support
+- Full RTL and LTR interface support
 - Registration, verification, and account management
 - Opportunity creation, briefings, questions, and proposals
 - Notifications, emails, and system messages
 - NDA and agreement workflows
-- Administrative dashboards and moderation tools
+- Administration and moderation tools
 - Search and matching across Arabic and English terminology
-- Appropriate date, number, and currency formats
+- Localised dates, numbers, and currencies
 
-The platform is intended for international availability. Its initial commercial focus is Saudi Arabia, followed by the GCC and MENA. Legal, regulatory, tax, and data-residency requirements must be assessed for each market.
+## 🏗️ Product and technology direction
 
-## 15. Security and privacy direction
+The initial experience is a responsive web platform. Native mobile applications may be considered later.
 
-Security and privacy are foundational requirements. Architecture and implementation must address, at minimum:
+No technology stack is fixed. Architecture decisions will follow documented functional, security, operational, and cost requirements.
+
+Security and privacy are foundational. The design must address:
 
 - Strong authentication and secure account recovery
 - Role-based access control and least privilege
 - Tenant- and opportunity-level data isolation
 - Encryption in transit and at rest
-- Secure document storage and access control
-- Audit logging for sensitive operations
+- Secure document storage and metadata handling
+- Audit logging for sensitive actions and disclosures
 - Protection against account takeover, abuse, scraping, and automated attacks
-- Secure handling of identity and verification records
-- Data minimisation and purpose limitation
-- Retention, archival, and deletion rules based on classification and legal requirements
-- Secure development, dependency management, testing, and vulnerability handling
-- Incident response and security monitoring
+- Data minimisation, retention, archival, and deletion controls
+- Secure development, testing, vulnerability handling, and incident response
 
-Sensitive information must not leak through search results, notifications, logs, URLs, exports, or indirect metadata. Threat modelling and privacy impact assessment should inform architecture before implementation.
+Sensitive information must not leak through search results, notifications, logs, URLs, exports, or indirect metadata.
 
-No technology stack is fixed. Technology decisions will follow documented functional, security, operational, and cost requirements.
+## 🧑‍⚖️ Governance and administration
 
-## 16. Product delivery approach
+The platform owner can appoint administrators and operators with role-specific permissions.
+
+Expected responsibilities include opportunity and participant review, verification exceptions, moderation, disclosure approvals, complaints, audit oversight, enterprise administration, and account restrictions.
+
+Administrative access must follow least-privilege principles and produce auditable records. The platform's role in disputes about independently contracted work must be clearly distinguished from disputes about platform conduct.
+
+## 🗺️ Delivery approach
 
 The objective is a complete, validated platform before public launch. Development can proceed in controlled phases, with internal testing and a private beta before public availability.
-
-Proposed workstreams:
 
 1. Business concept and strategic definition
 2. Product requirements and opportunity workflows
@@ -243,133 +232,124 @@ Proposed workstreams:
 4. Security and technical architecture
 5. Arabic and English UX/UI design
 6. Platform implementation
-7. Security, functional, usability, and performance testing
+7. Functional, security, usability, and performance testing
 8. Controlled beta and launch readiness
 9. Public launch
 
-A detailed development plan will define milestones, dependencies, deliverables, acceptance criteria, and status. A phase is not complete merely because its code exists; it must satisfy its acceptance criteria.
+A phase is complete only when its acceptance criteria are met, not merely when its code has been written.
 
-## 17. Repository structure
+## 📚 Documentation
 
-The repository is the source of truth for approved business, product, technical, security, and delivery documentation. The following is the intended structure; directories will be added as documents are developed.
+The repository is the working source of truth for Matchi's business, product, trust, architecture, security, and delivery documentation.
 
-```text
-matchi/
-├── README.md
-├── docs/
-│   ├── business/
-│   │   ├── business-concept.md
-│   │   ├── business-model.md
-│   │   └── strategic-blueprint.md
-│   ├── product/
-│   │   ├── product-requirements.md
-│   │   ├── user-roles-and-journeys.md
-│   │   ├── opportunity-lifecycle.md
-│   │   └── matching-and-evaluation.md
-│   ├── trust-and-governance/
-│   │   ├── confidentiality-framework.md
-│   │   ├── verification-and-reputation.md
-│   │   ├── privacy-and-data-governance.md
-│   │   └── operational-governance.md
-│   ├── architecture/
-│   │   ├── system-architecture.md
-│   │   ├── data-architecture.md
-│   │   └── integrations.md
-│   ├── security/
-│   │   ├── security-requirements.md
-│   │   ├── threat-model.md
-│   │   └── secure-development.md
-│   └── delivery/
-│       ├── development-plan.md
-│       ├── testing-and-quality.md
-│       └── release-readiness.md
-├── apps/
-├── packages/
-└── .github/
-    └── workflows/
-```
+<details>
+<summary><strong>📖 Business</strong></summary>
 
-This is a planning structure, not a claim that these directories or components have already been implemented.
+- [Business Concept](docs/business/business-concept.md)
+- [Business Model](docs/business/business-model.md)
+- [Strategic Blueprint](docs/business/strategic-blueprint.md)
 
-## 18. Decision status
+</details>
 
-To avoid turning assumptions into requirements, decisions will be tracked in three categories.
+<details>
+<summary><strong>🧭 Product</strong></summary>
 
-### Confirmed direction
+- [Product Requirements Document](docs/product/product-requirements.md)
+- [User Roles and Journeys](docs/product/user-roles-and-journeys.md)
+- [Opportunity Lifecycle](docs/product/opportunity-lifecycle.md)
+- [Matching and Evaluation](docs/product/matching-and-evaluation.md)
 
-- The product is a digital platform, not an event-only or manually operated service.
-- It combines blind matchmaking, confidential procurement, and business opportunity exchange.
-- It serves multiple industries and a broad range of clients and providers.
-- It supports projects and longer-term commercial relationships.
-- Arabic and English are required from the first release.
-- It is intended for international availability, with Saudi Arabia as the initial commercial focus.
-- The first product interface is web-based; native mobile applications may be considered later.
-- Registration is intended to be free, with optional premium memberships and enterprise services.
-- The platform will not process project payments in the initial direction.
-- It is intended to operate under InfoLogix.
-- A complete platform is required before public launch, with phased development and controlled validation.
+</details>
 
-### Proposed design direction
+<details>
+<summary><strong>🔐 Trust and Governance</strong></summary>
 
-- A configurable competitive group, with up to three competing providers as the default design ceiling.
-- Automated discovery supported by human qualification.
-- Three progressive information-disclosure levels.
-- Moderated questions and controlled communications.
-- Anonymous proposal evaluation followed by an agreed NDA and identity-disclosure process.
-- Verified, evidence-based reputation indicators.
-- Classification-based retention and access controls.
-- Granular administrative roles and audit trails.
+- [Confidentiality Framework](docs/trust-and-governance/confidentiality-framework.md)
+- [Verification and Reputation](docs/trust-and-governance/verification-and-reputation.md)
+- [Privacy and Data Governance](docs/trust-and-governance/privacy-and-data-governance.md)
+- [Operational Governance](docs/trust-and-governance/operational-governance.md)
 
-These are proposals to validate during specification, not final implementation decisions.
+</details>
 
-### Open decisions
+<details>
+<summary><strong>🏗️ Architecture</strong></summary>
 
-- Final product brand and naming
-- Matching logic, weighting, and human-review criteria
-- Opportunity categories and category-specific workflows
-- Supplier-count configuration and exceptions
-- Evaluation criteria and scoring controls
-- Success-fee triggers and anti-circumvention provisions
-- NDA signing mechanism and jurisdiction-specific legal terms
-- Verification providers and evidence standards
-- Data retention periods and market-specific requirements
-- Technology stack, hosting, and deployment architecture
-- Pricing, subscription limits, and operational support model
+- [System Architecture](docs/architecture/system-architecture.md)
+- [Data Architecture](docs/architecture/data-architecture.md)
+- [Integration Catalogue](docs/architecture/integrations.md)
 
-## 19. Documentation and decision control
+</details>
 
-Project documents should distinguish clearly between:
+<details>
+<summary><strong>🛡️ Security</strong></summary>
 
-- **Confirmed:** explicitly agreed product or business decisions.
-- **Proposed:** recommendations awaiting review or approval.
-- **Open:** questions requiring a decision or further evidence.
+- [Security Requirements](docs/security/security-requirements.md)
+- [Threat Model](docs/security/threat-model.md)
+- [Secure Development Standard](docs/security/secure-development.md)
 
-Material changes to approved requirements should be recorded with rationale and impact. Product, security, legal, and operational requirements should remain traceable to relevant decisions.
+</details>
 
-## 20. Current project status
+<details>
+<summary><strong>🚀 Delivery</strong></summary>
 
-The project is in the **business and product definition stage**.
+- [Development Plan](docs/delivery/development-plan.md)
+- [Testing and Quality Strategy](docs/delivery/testing-and-quality.md)
+- [Release Readiness](docs/delivery/release-readiness.md)
 
-The immediate priority is to complete and validate the business concept and strategic blueprint. The next step is to translate the approved direction into a detailed product requirements document and operating model. Technical architecture should follow those requirements rather than precede them.
+</details>
 
-No production application, matching engine, identity-verification integration, NDA signing service, or payment functionality is represented as implemented by this README.
+## 📌 Project status
 
-## 21. Working principles for contributors
+**Current stage:** Business and product definition.
 
-1. Read relevant approved product and security requirements before implementation.
-2. Do not make unapproved product decisions through code.
-3. Keep secrets, credentials, personal data, and real verification documents out of the repository.
-4. Document assumptions and external dependencies.
-5. Include appropriate tests and acceptance evidence with implementation changes.
-6. Consider Arabic RTL and English LTR behaviour in every user-facing feature.
-7. Treat anonymity, confidentiality, access control, and auditability as core requirements.
+The documentation baseline has been established. The next work is to review the documents together, resolve open decisions, validate the business assumptions, and approve the product requirements before implementation begins.
+
+| Area | Status |
+|---|---|
+| Repository and README | Established |
+| Business documentation | Draft |
+| Product documentation | Draft |
+| Trust and governance | Draft |
+| Architecture | Conceptual draft |
+| Security | Baseline draft |
+| Delivery planning | Initial draft |
+| Product implementation | Not started |
+
+All documents remain working drafts unless explicitly marked as approved. A documented capability is not necessarily an implemented capability.
+
+## 🤝 Working principles
+
+1. Read approved requirements before implementing a feature.
+2. Do not turn assumptions into product decisions through code.
+3. Never commit secrets, credentials, personal data, or real verification documents.
+4. Document assumptions, dependencies, and material design decisions.
+5. Include tests and acceptance evidence with implementation changes.
+6. Design every user-facing feature for Arabic RTL and English LTR.
+7. Treat confidentiality, access control, and auditability as core requirements.
 8. Prefer small, reviewable changes with clear commit messages.
 
-## 22. Disclaimer
+## 💡 Further project principles
 
-This README describes the current project direction and working assumptions. It is not a legal commitment, a final product specification, or a statement that the described capabilities are already available. Legal, regulatory, security, and commercial details remain subject to formal analysis and approval.
+- **Capability before visibility:** relevance and evidence should matter more than paid exposure.
+- **Minimum necessary disclosure:** share only what a participant needs at each stage.
+- **Comparable proposals:** define the brief and evaluation rules before the competition begins.
+- **Human oversight where it matters:** automation should support qualification, not silently make every consequential decision.
+- **Trust must be earned and evidenced:** verification labels and reputation signals must have clear meanings and limits.
+
+## ⚠️ Important note
+
+This README describes the current project direction and working assumptions. It is not a legal commitment, final product specification, or statement that the described capabilities are already available. Legal, regulatory, security, and commercial details remain subject to formal analysis and approval.
 
 ---
 
-**Matchi**  
-A project by InfoLogix
+<div align="center">
+
+  <p><strong>Matchi</strong></p>
+  <p>Built around trust. Designed for better business connections.</p>
+  <p><sub>A project by InfoLogix · Working name</sub></p>
+
+</div>
+
+### 🎨 Visual asset attribution
+
+Animated Fluent Emoji images in this README are referenced from [Animated Fluent Emojis](https://animated-fluent-emoji.vercel.app/) by [Tarikul-Islam-Anik](https://github.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis). The source project notes that the emoji artwork is associated with Microsoft and credits its media sources. Review the source project's terms and applicable rights before redistributing or using these assets beyond this README.

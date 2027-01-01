@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="180" viewBox="0 0 720 180" role="img" aria-labelledby="title desc">
+  <title id="title">Matchi</title>
+  <desc id="desc">Matchi wordmark with an abstract blue and violet interlocking M symbol.</desc>
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1687FF"/><stop offset="1" stop-color="#2454D8"/></linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8B5CF6"/><stop offset="1" stop-color="#5B3BE8"/></linearGradient>
+  </defs>
+  <g transform="translate(18 22)">
+    <path d="M14 94 56 26Q66 10 82 23l45 38 45-38q16-13 26 3l42 68q8 14-6 23l-17 11q-14 9-23-5l-67-54-67 54q-9 14-23 5l-17-11q-14-9-6-23Z" fill="url(#blue)"/>
+    <path d="m127 61 45-38q16-13 26 3l42 68q8 14-6 23l-17 11q-14 9-23-5l-67-54Z" fill="url(#violet)"/>
+    <path d="m82 23 45 38-67 54q-9 14-23 5l-17-11q-14-9-6-23l42-68Q66 10 82 23Z" fill="url(#blue)"/>
+    <path d="m60 115 67-54 67 54-17 11q-14 9-23-5l-27-22-27 22q-9 14-23 5Z" fill="#173A9B"/>
+  </g>
+  <text x="300" y="121" font-family="Inter, Arial, sans-serif" font-size="104" font-weight="750" letter-spacing="-4" fill="#101B3A">Matchi</text>
+</svg>

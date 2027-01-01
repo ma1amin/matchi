@@ -8,7 +8,7 @@
 
   <img src="assets/brand/matchi-logo.svg" alt="Matchi logo" width="360" />
 
-  <img src="assets/brand/matchi-readme-banner.jpg" alt="Matchi full project overview: concept, workflow, benefits, documentation and roadmap" width="100%" />
+  <img src="assets/brand/Matchi%20Banner.png" alt="Matchi full project overview: concept, workflow, benefits, documentation and roadmap" width="100%" />
 
   <p><strong>Confidential opportunities. Qualified connections. Better decisions.</strong></p>
 

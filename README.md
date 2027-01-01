@@ -6,7 +6,7 @@
 
 <div align="center">
 
-  <h1>Matchi</h1>
+  <img src="assets/brand/matchi-logo.svg" alt="Matchi logo" width="360" />
 
   <p><strong>Confidential opportunities. Qualified connections. Better decisions.</strong></p>
 
@@ -32,6 +32,8 @@
     <a href="#-how-it-works">How it works</a>
     ·
     <a href="#-documentation">Documentation</a>
+    ·
+    <a href="README.ar.md">العربية</a>
   </p>
 
 </div>
@@ -238,6 +240,12 @@ The objective is a complete, validated platform before public launch. Developmen
 
 A phase is complete only when its acceptance criteria are met, not merely when its code has been written.
 
+## 🗺️ Roadmap and architecture
+
+- [Product roadmap](ROADMAP.md) — proposed phases and exit criteria.
+- [Architecture overview](docs/architecture/architecture-overview.md) — logical domains, trust boundaries, and open decisions.
+- [Brand identity](BRAND-IDENTITY.md) — proposed visual and verbal direction.
+
 ## 📚 Documentation
 
 The repository is the working source of truth for Matchi's business, product, trust, architecture, security, and delivery documentation.
@@ -316,6 +324,13 @@ The documentation baseline has been established. The next work is to review the 
 | Product implementation | Not started |
 
 All documents remain working drafts unless explicitly marked as approved. A documented capability is not necessarily an implemented capability.
+
+## 🤝 Project governance
+
+- [Contributing guide](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
+- [Code of conduct](CODE_OF_CONDUCT.md)
+- [Arabic README](README.ar.md)
 
 ## 🤝 Working principles
 
